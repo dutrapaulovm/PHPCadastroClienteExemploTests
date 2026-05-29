@@ -2,7 +2,7 @@
 
 Este projeto foi desenvolvido como exemplo acadêmico para a disciplina de Engenharia de Software. É uma aplicação web de Cadastro de Clientes construída do zero, aplicando o padrão de arquitetura **MVC (Model-View-Controller)** utilizando **PHP Puro**, com foco em boas práticas, separação de responsabilidades e código testável.
 
-A interface gráfica foi desenhada usando o **Bootstrap 5**, entregando um layout limpo, agradável e responsivo.
+A interface gráfica foi desenhada usando o **Bootstrap 5**.
 
 ---
 
